@@ -3,7 +3,7 @@
     {
       "id": "072d06b3-b1c0-41af-b8d2-cd4d55c2f5df",
       "email": "admin@gmail.com",
-      "passwordHash": "b560f28728e4df76653a95df85274091:0a1d754037cc5320072a9f2a1debac8e338a6545b35f9a45bef27195da8b79fbcaee782f562a187a10fda0ec1ec80f2947f5d354721aaa7944a8a6eb020bdd57"
+      "passwordHash": "053eb64a659f4bab6e96abcf3726ad56:d982a84cbb8eccd83ee42b84bc81715e61d48674911173c5071792d207e87dc76ee198862398bd4e620fd0083ad8563e2e7c48e7cad31b76f00ecdbe122c332a"
     }
   ],
   "settings": {
@@ -21,25 +21,10 @@
     "collegeDetails": "The college offers programmes across commerce, management and technology, and encourages participation in cultural festivals, sports, seminars, industrial visits and NSS activities. It is affiliated with the University of Mumbai for its degree programmes.",
     "collegeAddress": "Plot No. 3, 4, 5, Sector 2, Sanpada (W), Behind Sanpada Railway Station, Navi Mumbai – 400705",
     "collegeWebsite": "https://scct.edu.in/",
-    "sheetWebhookUrl": "",
-    "sheetWebhookToken": ""
+    "sheetWebhookUrl": "https://script.google.com/macros/s/AKfycbz_GBbR3lluZLTDRTnk43EOTnWA8Io9saDi5dSn2Z70aXb0TFCI7fouo-Q5pQbBCZaskg/exec",
+    "sheetWebhookToken": "91f8c54a75aa5e0ff688f9e0835390c2b9399ab4f457d6ca4157454669b04b41"
   },
-  "events": [
-    {
-      "title": "dfs",
-      "category": "sdf",
-      "day": "Day 1",
-      "date": "sdfd",
-      "time": "sdf",
-      "venue": "dsf",
-      "contact": "sdfds",
-      "description": "dsfds",
-      "rules": "sfdsfsdf",
-      "image": "",
-      "featured": false,
-      "id": "item-1796739014864-keb3p"
-    }
-  ],
+  "events": [],
   "members": [],
   "faqs": [],
   "registrations": []

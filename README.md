@@ -16,7 +16,7 @@ A responsive Node.js website for Galaxia i-Fest with a local JSON database, admi
 5. Admin: `http://localhost:3000/admin`.
 6. Core Members: `http://localhost:3000/members`.
 
-The initial admin account is the one supplied for the original project. Sign in and change its password immediately in **Security**. The site stores a salted scrypt password hash, not the plain password.
+The previously shipped default admin password is disabled. Configure `ADMIN_PASSWORD` with a unique password of at least 12 characters before signing in or accepting registrations. On startup, the server replaces a legacy default password with this value. The site stores a salted scrypt password hash, not the plain password.
 
 ## Admin features
 
@@ -41,9 +41,9 @@ The project includes `google-sheets/Code.gs`.
 5. Deploy as a **Web app**, choose **Execute as: Me**, and choose an access option allowed by your Google account / Workspace policy. The endpoint checks the token before writing.
 6. Copy the deployed Web App URL.
 7. In the website admin, open **Website & Google Sheets**, paste the Web App URL and the exact same token, then save.
-8. Submit a test event registration and verify that a `Registrations` tab appears in the spreadsheet.
+8. Deploy the current script as a new version and use its Web App URL. Each event receives its own tab, keyed by event ID; older `Registrations` tabs are left untouched for manual review. Existing events can be saved again in the admin to create their tabs.
 
-The website stores each registration in `data/db.json` first. If Google Sheets is temporarily unavailable, the website database still retains the entry and the form displays a sync warning. Use the admin CSV export as a backup.
+The website stores each registration in `data/db.json` first. If Google Sheets is temporarily unavailable, the form displays a warning and administrators can use **Retry Sheets**. Event or registration deletion is blocked if Sheets cannot confirm it. The local JSON file requires persistent storage; it is not suitable for an ephemeral serverless deployment.
 
 ## Data and uploads
 
