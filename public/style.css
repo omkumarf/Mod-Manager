@@ -102,3 +102,11 @@ body::before{content:"";position:fixed;z-index:-1;inset:-5%;pointer-events:none;
 .members-layout .members-footer{padding:26px 6%;gap:18px}
 .members-footer p{margin:0}
 @media(max-width:760px){.members-layout .members-hero{min-height:0;padding:124px 6% 52px}.members-layout .page-hero h1{font-size:48px}.members-layout .members-page{padding:48px 6% 64px}.members-heading .section-note{margin-top:16px}.members-empty{padding:24px}.members-layout .members-footer{gap:14px;padding:28px 6%}}
+
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
+body>main{flex:1 0 auto}
+.events-page,.registration-page{min-height:0}
+.footer,.members-layout .members-footer{display:flex;flex-shrink:0;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;padding:26px 6%;font-size:14px;line-height:1.5}
+.footer p{margin:0}
+.footer>div:last-child{display:flex;flex-wrap:wrap;gap:18px}
+@media(max-width:760px){.footer,.members-layout .members-footer{flex-direction:column;align-items:flex-start;gap:14px;padding:28px 6%;text-align:left}.footer>div:last-child{justify-content:flex-start}}
